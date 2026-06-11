@@ -1,0 +1,115 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+#wrapper{
+    width:70%;
+    margin:30px auto;
+    background:#fff;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+/* Banner */
+
+#page-banner{
+    text-align:center;
+    padding:50px 20px;
+    background:url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba')
+    center/cover;
+}
+
+#page-banner h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+#page-banner p{
+    font-size:18px;
+}
+
+/* Movie List */
+
+#movie-list{
+    padding:30px;
+}
+
+#movie-list h2{
+    margin-bottom:20px;
+    color:#444;
+}
+
+#movie-list ul{
+    list-style:none;
+}
+
+#movie-list li{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px;
+    margin:10px 0;
+    border-left:5px solid #8e44ad;
+    background:#fafafa;
+    transition:0.3s;
+}
+
+#movie-list li:hover{
+    border-left-color:#333;
+    background:#f0f0f0;
+}
+
+.name{
+    font-size:18px;
+    color:#333;
+}
+
+.delete{
+    background:#d63031;
+    color:white;
+    padding:8px 15px;
+    border-radius:4px;
+    cursor:pointer;
+    font-size:14px;
+}
+
+.delete:hover{
+    background:#b71c1c;
+}
+
+/* Add Movie Form */
+
+#add-movie{
+    display:flex;
+    justify-content:center;
+    padding:25px;
+    gap:10px;
+}
+
+#add-movie input{
+    width:60%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:4px;
+    font-size:16px;
+}
+
+#add-movie button{
+    background:#2e7d32;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:4px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+#add-movie button:hover{
+    background:#1b5e20;
+}
